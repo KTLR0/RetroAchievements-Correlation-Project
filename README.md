@@ -5,4 +5,6 @@ The video game industry and its objective of marketing is a wide point of conten
 
 Kien Le, Hamza Bhatti
 
+- 12/18/2025 - 
+Project by Kien and Hamza. The actual project is private on a Rutgers community, so this is a copy for public showing.
 

@@ -1,0 +1,39 @@
+Date,Day,Event,Time
+2021-02-17,Wednesday,Nintendo Direct,
+2021-03-04,Thursday,Smash Bros. Ultimate DLC,
+2021-04-14,Wednesday,Indie World,
+2021-06-15,Tuesday,Nintendo Direct (E3 2021)
+2021-06-28,Monday,Smash Bros. Ultimate DLC,
+2021-08-11,Wednesday,Indie World
+2021-09-23,Thursday,Nintendo Direct
+2021-10-05,Tuesday,Smash Bros. Ultimate DLC
+2021-10-15,Friday,Animal Crossing
+2021-11-15,Wednesday,Indie World
+2018-01-11,Thursday,Mini,14 mins
+2018-03-08,Thursday,Nintendo Direct,34 mins
+2018-03-20,Tuesday,Nindies Showcase,12 mins
+2018-06-12,Tuesday,Nintendo Direct (E3 2018),43 mins
+2018-08-08,Wednesday,Smash Bros. Ultimate,27 mins
+2018-08-20,Monday,Indie Highlights (EU),23 mins
+2018-08-28,Tuesday,Nindies Showcase,16 mins
+2018-08-29,Wednesday,Dragalia Lost Mobile,13 mins
+2018-09-13,Thursday,Nintendo Direct,38 mins
+2018-11-01,Thursday,Smash Bros. Ultimate,41 mins
+2017-01-18,Wednesday,Fire Emblem,19 mins
+2017-02-28,Tuesday,Nindies Showcase,18 mins
+2017-04-12,Wednesday,Nintendo Direct,36 mins
+2017-05-17,Wednesday,ARMS,23 mins
+2017-06-13,Tuesday,E3 2017 Spotlight,25 mins
+2017-09-13,Wednesday,Nintendo Direct,46 mins
+2017-10-24,Tuesday,Animal Crossing Mobile,14 mins
+2017-11-07,Tuesday,Xenoblade Chronicles 2,16 mins
+2016-03-03,Thursday,Nintendo Direct,41 mins
+2016-09-01,Thursday,3DS,33 mins
+2016-10-20,Thursday,Nintendo Switch reveal trailer,3 mins
+2016-11-02,Wednesday,Animal Crossing: New Leaf,16 mins
+2017-03-03,x, Nintendo Switch Release
+2016-03-04, x, The Legend of Zelda: Twilight Princess HD released
+2016-03-05, x, Metroid Prime: Federation Force released
+2021-03-31, x, Super Mario 3D All-Stars REMOVED from Public Purchase
+2017-10-27, x, Super Mario Odyssey Release
+
